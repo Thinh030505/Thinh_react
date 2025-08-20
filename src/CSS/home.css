@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #304F47;
+    padding: 16px 100px;
+}
+
+.content_icon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.container_menu {
+    margin: 10px 40px;
+}
+
+.section-1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Menu {
+    margin-left: 50px;
+    margin-right: 388px;
+    display: flex;
+    gap: 20px;
+}
+
+a {
+    font-size: 20px;
+}
+
+.Button {
+
+    padding: 11px 24px;
+    color: white;
+    background: #C7923E;
+    border-radius: 10px;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bg-container {
+    height: 720px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-overlay {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    top: 195px;
+    text-align: left;
+    padding: 0 120px;
+}
+
+.section-content h1 {
+    font-size: 60px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.section-content p {
+    font-size: 20px;
+    margin-top: 15px;
+    color: #fff;
+}
+
+.section-arrows {
+    position: absolute;
+    top: 35%;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+    transform: translateY(-50%);
+}
+
+.arrow {
+    background: transparent;
+    border: 5px solid #fff;
+    color: #fff;
+    font-size: 28px;
+    padding: 14px 18px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.search-box {
+    position: absolute;
+    bottom: 20%;
+    justify-content: center;
+    background: #304f47;
+    padding: 16px 32px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 80%;
+    color: white;
+}
+
+.search-input {
+    flex: 1;
+    padding: 18px 15px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.search-options {
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+}
+
+.search-options span b {
+    display: block;
+    font-weight: bold;
+}
+
+.button {
+    background: #c7923e;
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
